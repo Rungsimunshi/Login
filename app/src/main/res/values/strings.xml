@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AppLogin24-3</string>
+    <string name="logo_app">Logo app</string>
+    <string name="email">Email</string>
+    <string name="password">password</string>
+    <string name="loginButton">Login</string>
+    <string name="create_an_accouat">create_an_Accouat</string>
+    <string name="create_an_account">Create_an_Account</string>
+    <string name="username">Username</string>
+    <string name="comfrim_password">Comfrim Password</string>
+    <string name="register">Register</string>
+    <string name="already_have_an_account_login_here">Already have an Account Login Here</string>
+</resources>
